@@ -107,7 +107,10 @@ public static class CodexProvider
             var remaining = window.RemainingPercent is null ? null : UiText.RemainingHint(Formatting.PercentRemaining(window.RemainingPercent.Value));
             var reset = window.ResetsAt is null ? null : UiText.ResetHint(Formatting.FormatReset(window.ResetsAt, updated));
             var hint = string.Join(" · ", new[] { remaining, reset }.Where(part => !string.IsNullOrEmpty(part)));
-            return new UsageMetric(window.Label, window.UsedPercent, string.IsNullOrEmpty(hint) ? null : hint);
+            return new UsageMetric(window.Label, window.UsedPercent, string.IsNullOrEmpty(hint) ? null : hint)
+            {
+                ResetsAt = window.ResetsAt,
+            };
         }).ToList();
         var usedPercent = windows.Count > 0 ? windows[0].UsedPercent : null;
         return new ProviderSnapshot(

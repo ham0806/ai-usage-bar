@@ -20,7 +20,10 @@ public sealed record RateWindow(
 public sealed record UsageMetric(
     string Label,
     double? UsedPercent = null,
-    string? Hint = null);
+    string? Hint = null)
+{
+    public DateTimeOffset? ResetsAt { get; init; }
+}
 
 public sealed record ProviderSnapshot(
     string ProviderId,

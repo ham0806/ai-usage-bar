@@ -33,7 +33,7 @@ public static class AppLog
                 File.AppendAllText(path, line + Environment.NewLine);
             }
         }
-        catch (IOException)
+        catch (Exception error) when (error is IOException or UnauthorizedAccessException)
         {
         }
     }

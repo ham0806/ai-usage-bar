@@ -537,7 +537,10 @@ public static class OpenCodeProvider
             var hint = window.ResetsAt is null
                 ? (IsRollingLabel(window.Label) ? UiText.StartsOnFirstUse : null)
                 : UiText.ResetHint(Formatting.FormatReset(window.ResetsAt, updated));
-            return new UsageMetric(window.Label, window.UsedPercent, hint);
+            return new UsageMetric(window.Label, window.UsedPercent, hint)
+            {
+                ResetsAt = window.ResetsAt,
+            };
         }).ToList();
 
         // バーは 5時間（Rolling）の使用率を出す。無い場合だけ先頭の枠に戻す。

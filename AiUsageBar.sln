@@ -9,6 +9,8 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AiUsageBar.Core", "src\AiUs
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AiUsageBar", "src\AiUsageBar\AiUsageBar.csproj", "{6D4750A6-1C88-49EF-B53D-EF1BE7CED3C4}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AiUsageBar.HomeAssistant", "src\AiUsageBar.HomeAssistant\AiUsageBar.HomeAssistant.csproj", "{CBCA7B88-11A7-4FA2-9059-AD42FF82F399}"
+EndProject
 Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "tests", "tests", "{059CB1EE-FEE0-4EF7-BE74-E96883F2BFC6}"
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AiUsageBar.Tests", "tests\AiUsageBar.Tests\AiUsageBar.Tests.csproj", "{4CB226BD-0662-4F1E-B581-E0145F710A8D}"
@@ -30,6 +32,10 @@ Global
 		{6D4750A6-1C88-49EF-B53D-EF1BE7CED3C4}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{6D4750A6-1C88-49EF-B53D-EF1BE7CED3C4}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{6D4750A6-1C88-49EF-B53D-EF1BE7CED3C4}.Release|Any CPU.Build.0 = Release|Any CPU
+		{CBCA7B88-11A7-4FA2-9059-AD42FF82F399}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{CBCA7B88-11A7-4FA2-9059-AD42FF82F399}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{CBCA7B88-11A7-4FA2-9059-AD42FF82F399}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{CBCA7B88-11A7-4FA2-9059-AD42FF82F399}.Release|Any CPU.Build.0 = Release|Any CPU
 		{4CB226BD-0662-4F1E-B581-E0145F710A8D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
 		{4CB226BD-0662-4F1E-B581-E0145F710A8D}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{4CB226BD-0662-4F1E-B581-E0145F710A8D}.Release|Any CPU.ActiveCfg = Release|Any CPU

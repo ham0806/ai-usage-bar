@@ -28,5 +28,8 @@ jobs:
         with:
           global-json-file: global.json
 
+      - name: Build all projects
+        run: dotnet build AiUsageBar.sln -c Release --nologo
+
       - name: Test
-        run: dotnet test AiUsageBar.sln -c Release --nologo
+        run: dotnet test AiUsageBar.sln -c Release --no-build --nologo
